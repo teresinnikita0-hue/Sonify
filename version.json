@@ -1,6 +1,6 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.62",
   "url": "https://github.com/teresinnikita0-hue/Sonify/releases/download/v1.0.62/Sonify-Setup-1.0.62.exe",
   "sha256": "d4807976a2ede04906488841b6e4513d4dc2f7ab4d6de19446872007997b19d9",
-  "notes": "Проверка обновления с GitHub"
+  "notes": "Проверка обновлений при запуске и установка новой версии прямо из плеера"
 }
