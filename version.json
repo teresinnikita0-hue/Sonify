@@ -1,6 +1,6 @@
 {
-  "version": "1.0.64",
-  "url": "https://github.com/teresinnikita0-hue/Sonify/releases/download/v1.0.64/Sonify-Setup-1.0.64.exe",
-  "sha256": "690dfa4b16059457f206ad4a2210879b7632d40f82ec2550a73f3edc2c34d7d0",
-  "notes": "Праздничная тема «Новый год»: снегопад и гирлянды на обложке"
+  "version": "1.0.65",
+  "url": "https://github.com/teresinnikita0-hue/Sonify/releases/download/v1.0.65/Sonify-Setup-1.0.65.exe",
+  "sha256": "b252cd08d8dbe87c81d632022e055417e7c5367917c8e605c16ba14add76a0e9",
+  "notes": "Компактные гирлянды со случайным морганием и новое окно «Данные и память»"
 }
